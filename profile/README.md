@@ -14,7 +14,7 @@ A complete desktop suite for **Omarchy**, with floating bars, coordinated panels
 curl -fsSL https://velunori.github.io/install.sh | bash -s -- --all
 ```
 
-Run it from an unlocked Omarchy desktop terminal, without `sudo`. Omit `--all` to choose components interactively. The script shows the plan, checks prerequisites and asks for confirmation before changing anything. The shared library is added automatically, and you can keep your current bar, theme or lock screen. Read the [installation guide](https://velunori.github.io/guide.html) for requirements, recovery and current limits.
+Run it from an unlocked Omarchy desktop terminal, without `sudo`. Omit `--all` to start with Velunori Plugins, choose the full suite or open the terminal list. The script shows the plan, checks prerequisites and asks for confirmation before changing anything. The shared library is added automatically, and you can keep your current bar, theme or lock screen. Read the [installation guide](https://velunori.github.io/guide.html) for requirements, recovery and current limits.
 
 ### The suite
 
@@ -30,6 +30,7 @@ Run it from an unlocked Omarchy desktop terminal, without `sudo`. Omit `--all` t
 | [weather](https://github.com/Velunori/weather) | Saved cities and a weekly forecast |
 | [update](https://github.com/Velunori/update) | A window for Omarchy's system updater |
 | [lockscreen](https://github.com/Velunori/lockscreen) | Serene lock screen using Omarchy's lock service |
+| [plugins](https://github.com/Velunori/plugins) | Manage suite modules, installed plugins and the Omarchy Marketplace |
 | [theme](https://github.com/Velunori/theme) | Palette, Dusk wallpaper and window styling |
 
 ### Contribute
